@@ -1,0 +1,27 @@
+{
+  "name": "rann-trip-pass",
+  "version": "1.0.0",
+  "private": true,
+  "main": "server.js",
+  "engines": {
+    "node": ">=22 <25"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "create-admin": "node scripts/create-admin.js",
+    "live:setup": "node scripts/live-setup.js",
+    "live:admin": "node --env-file=.env.live scripts/create-admin.js",
+    "live:backup": "node --env-file=.env.live scripts/backup.js",
+    "live:restore": "node --env-file=.env.live scripts/backup.js restore"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Agency trip bookings and admin dashboard",
+  "dependencies": {
+    "express": "^4.22.3",
+    "pg": "^8.23.1",
+    "qrcode": "^1.5.4",
+    "serverless-http": "^3.2.0"
+  }
+}

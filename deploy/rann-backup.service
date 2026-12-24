@@ -1,0 +1,6 @@
+[Unit]
+Description=Back up Rann booking data
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash /opt/rann/deploy/backup.sh

@@ -1,0 +1,15 @@
+[build]
+  command = "rm -rf dist && mkdir dist && cp -R public dist/static"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+[functions]
+  directory = "netlify/functions"
+
+[[headers]]
+  for = "/static/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Strict-Transport-Security = "max-age=31536000"

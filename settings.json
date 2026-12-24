@@ -1,0 +1,17 @@
+{
+  "agencyName": "Rann Explorer Tours",
+  "tagline": "White Rann · Kala Dungar · Dhordo",
+  "phone": "+91 90905 67859",
+  "address": "Bhuj, Kachchh, Gujarat",
+  "bookingPrefix": "RET",
+  "chargeLabels": { "entry": "Agency charge", "service": "Service charge" },
+  "currency": "₹",
+  "port": 3000,
+  "fees": {
+    "adult": { "label": "Adult", "entry": 100, "service": 40 },
+    "child": { "label": "Child", "entry": 50, "service": 20 },
+    "twoWheeler": { "label": "Two wheeler", "entry": 0, "service": 0 },
+    "fourWheeler": { "label": "Four wheeler", "entry": 0, "service": 0 }
+  },
+  "destinations": ["White Rann", "Kala Dungar", "White Rann & Kala Dungar", "Dhordo", "Khavda", "Hodko"]
+}

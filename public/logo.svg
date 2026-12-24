@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Rann Explorer Tours logo">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#34488f"/>
+      <stop offset="1" stop-color="#1e2a5a"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="31" fill="url(#sky)" stroke="#e8913a" stroke-width="2"/>
+  <circle cx="32" cy="27" r="9" fill="#e8913a"/>
+  <path d="M10 37 L22 26 L29 32 L38 21 L54 37 Z" fill="#141c3f"/>
+  <path d="M6 40 H58 A31 31 0 0 1 32 63 A31 31 0 0 1 6 40 Z" fill="#fbfaf7"/>
+  <path d="M14 45 L24 49 L34 45 L44 49 L52 45 M18 52 L28 56 L38 52 L46 55" fill="none" stroke="#d9cfbd" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>
